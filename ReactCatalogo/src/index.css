@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@utility bg-textura {
+  background-image:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(217, 119, 6, 0.14) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 15% 85%,
+      rgba(250, 248, 245, 0.06) 0%,
+      transparent 50%
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 48px
+    );
+}
+@utility textura-papel{
+    {
+    color: rgb(250 248 245 / 0.7);
+}
+}
